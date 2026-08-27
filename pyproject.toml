@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "biocal-agent"
+version = "0.1.0"
+description = "A research prototype for budgeted inverse finite-element calibration of soft tissue"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [
+  { name = "BioCal-Agent contributors" }
+]
+classifiers = [
+  "Development Status :: 2 - Pre-Alpha",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Scientific/Engineering",
+]
+dependencies = []
+
+[tool.setuptools.packages.find]
+include = ["biocal_agent*"]
+
+[tool.setuptools.package-data]
+biocal_agent = ["vendor/febio_uncertainsci/*.feb", "vendor/febio_uncertainsci/*.md", "vendor/febio_uncertainsci/LICENSE"]

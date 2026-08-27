@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this research prototype, please cite this repository and the primary methods listed in docs/REFERENCES.md."
+title: "BioCal-Agent: A Tool-Using Prototype for Budgeted Inverse Finite-Element Calibration"
+type: software
+authors:
+  - name: "BioCal-Agent contributors"
+version: 0.1.0
+date-released: 2026-08-27
+repository-code: "https://github.com/ryan967816-oss/BioCal-Agent"
+url: "https://github.com/ryan967816-oss/BioCal-Agent"
+license: MIT

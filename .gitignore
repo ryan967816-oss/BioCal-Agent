@@ -1,0 +1,25 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+build/
+dist/
+.coverage
+htmlcov/
+
+# Generated solver runs and machine-specific traces
+local_runs/
+runs/
+result.json
+solver_stdout.txt
+solver_stderr.txt
+
+# Presentation build intermediates
+.tmp/
+node_modules/
+*.inspect.ndjson
